@@ -1,0 +1,62 @@
+/* Styling the enitre page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F0F8FF;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Header styling */
+header {
+    background-color: #b3c8e3;
+    color: white;
+    padding: 25px;
+}
+
+/*About Me section */
+#about-me p {
+    text-align: justify;
+    background-color: #F0F8FF;
+    padding: 5px;
+    margin: 5px;
+    border-radius: 8px;
+    
+}
+
+/*Profile image */
+#profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+/* Skills section */
+section h2 {
+    margin-top: 30px;
+}
+
+ul {
+    list-style: disc;
+    text-align: left;
+    padding: 0;
+}
+
+ul li {
+    background-color: #ccdeeb;
+    margin: 8px auto;
+    padding: 10px;
+    width: 200px;
+    border-radius: 5px;
+}
+
+/* Footer */
+footer {
+    background-color: #222;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+    font-size: 12px;
+    opacity: 0.8;
+}
